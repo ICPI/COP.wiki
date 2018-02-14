@@ -1,6 +1,4 @@
-# Github posting rules
-
-Tips for posting issues
+### Tips for posting issues
 * Be specific
    * ex. help, the datapack isn't work --> this is not specific
    * ex. Mozambique Datapack, tab Allocation SNU X IM is not populating in Column XYZ --> better
